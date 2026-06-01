@@ -1,0 +1,31 @@
+body
+{
+    background-image: url("dicebackground.png");
+    background-size: contain;
+    background-color:rgb(0, 0, 0);
+    text-align: center;
+    font-family:sans-serif;
+}
+#mybutton
+{
+    padding:25px;
+    margin-top: 140px;
+    border-radius: 50px;
+    background-color:rgb(255, 255, 255);
+    font-size: 30px;
+}
+#mylabel
+{
+    display: inline-block;
+    text-align: center;
+    margin-top: 80px;
+    background-color:rgb(255, 255, 255);
+    font-size: 190px;
+    border-radius: 100px;
+    padding: 20px 20px;
+}
+#mybutton:hover
+{
+    background-color:rgb(219, 43, 43);
+    color:rgb(231, 231, 231);
+}
